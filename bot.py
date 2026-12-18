@@ -3,7 +3,7 @@ import time
 import threading
 
 TOKEN = '9276962782:AAF2mMuNAEOMx-juD-QPlaIv1RLL8C1tw0g'
-CHANNEL_ID = 'mlbb_guides_ru'
+CHANNEL_ID = '@mlbb_guides_ru'
 
 bot = telebot.TeleBot(TOKEN)
 
