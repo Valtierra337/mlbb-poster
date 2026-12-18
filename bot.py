@@ -20,7 +20,7 @@ def auto_post():
                 bot.send_message(CHANNEL_ID, post)
             except Exception as e:
                 print(e)
-            time.sleep(10)  # для теста, потом поставь 43200
+            time.sleep(3000000)  # для теста, потом поставь 43200
 
 threading.Thread(target=auto_post, daemon=True).start()
 bot.polling()
